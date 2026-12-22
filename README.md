@@ -26,7 +26,7 @@ Mode ringkas, satu baris per agent:
 | Agent | Sumber yang dikenali |
 | --- | --- |
 | Claude | Claude Code CLI atau ekstensi VS Code, dengan akun langganan |
-| Codex | Codex CLI, aplikasi desktop, atau ekstensi VS Code |
+| Codex | Aplikasi desktop, ekstensi VS Code, atau CLI bila `codex.exe` ada di PATH (instalasi npm mungkin perlu `codex_path`) |
 | Gemini | `agy` 1.5.22 ke atas, dari Antigravity CLI atau ekstensi VS Code, login dengan akun Google |
 
 Agent yang tidak terpasang tidak ditampilkan. Antigravity versi desktop saja belum didukung, karena tidak ada cara resmi untuk membaca kuotanya.
