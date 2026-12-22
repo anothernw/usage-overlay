@@ -8,7 +8,7 @@ Mode ringkas, satu baris per agent:
 
 ![Mode ringkas](docs/ringkas.png)
 
-> **English:** A lightweight always-on-top Windows overlay showing the remaining Claude, Codex, and Gemini (Antigravity) quota. It asks each vendor's own installed client for the numbers and never reads your login tokens. The interface is in Indonesian. Build with `cargo build --release` using the GNU toolchain (see [Instalasi](#instalasi)). Issues in English are welcome.
+> **English:** A lightweight always-on-top Windows overlay showing the remaining Claude, Codex, and Gemini (Antigravity) quota. It asks each vendor's own installed client for the numbers and never reads your login tokens. The interface is in Indonesian. Download `usage-overlay.exe` from the [latest release](https://github.com/anothernw/usage-overlay/releases/latest) and run it. Issues in English are welcome.
 
 ## Fitur
 
@@ -33,7 +33,14 @@ Agent yang tidak terpasang tidak ditampilkan. Antigravity versi desktop saja bel
 
 ## Instalasi
 
-Saat ini aplikasi dibangun dari kode sumber. Pasang [Rust](https://rustup.rs) dan Git, lalu jalankan:
+1. Unduh `usage-overlay.exe` dari [rilis terbaru](https://github.com/anothernw/usage-overlay/releases/latest).
+2. Simpan di folder tetap, misalnya `C:\Tools\UsageOverlay\`, lalu jalankan. Tidak ada yang perlu dipasang.
+
+Exe ini tidak ditandatangani secara digital, jadi Windows SmartScreen mungkin menampilkan peringatan. Pilih **More info → Run anyway** bila Anda memercayainya, cocokkan SHA-256-nya dengan yang tertulis di halaman rilis, atau bangun sendiri dari kode sumber.
+
+### Membangun dari kode sumber
+
+Pasang [Rust](https://rustup.rs) dan Git, lalu jalankan:
 
 ```powershell
 rustup toolchain install stable-x86_64-pc-windows-gnu
@@ -44,9 +51,7 @@ cargo +stable-x86_64-pc-windows-gnu build --release
 
 Toolchain GNU tidak memerlukan Visual Studio. Toolchain MSVC belum diuji.
 
-Hasilnya ada di `target\release\usage-overlay.exe`. Salin ke folder tetap, misalnya `C:\Tools\UsageOverlay\`, lalu jalankan. File ini bisa dipindah ke PC lain tanpa memasang Rust.
-
-Exe ini tidak ditandatangani secara digital, jadi Windows SmartScreen mungkin menampilkan peringatan di PC lain.
+Hasilnya ada di `target\release\usage-overlay.exe`.
 
 ## Pemakaian
 
@@ -115,6 +120,10 @@ cargo test
 | `src/main.rs` | Jendela, tray, menu, dan jadwal pembaruan |
 | `src/config.rs`, `src/time.rs` | Pengaturan dan waktu lokal |
 | `build.rs` | Menanam ikon ke dalam exe |
+
+## Lisensi
+
+[MIT](LICENSE)
 
 ---
 

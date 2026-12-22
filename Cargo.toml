@@ -2,6 +2,7 @@
 name = "usage-overlay"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Overlay Windows ringan untuk memantau sisa kuota Claude, Codex, dan Gemini"
 repository = "https://github.com/anothernw/usage-overlay"
 
